@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- header navigation -->
+<header>
+    <h2 class="logo">Logo</h2>
+
+    <div id="menu-icon">
+        <ion-icon name="menu-outline"></ion-icon>
+    </div>
+
+    <nav class="navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <button class="btnLogin-popup">Login</button>
+    </nav>
+</header>
+
+<!-- hero section start -->
+ <section class="hero" id="home">
+    <main class="content">
+        <h1>Build Your Modern Website</h1>
+        <p>Professional and responsive web development for businesses and personal projects.</p>
+        <a href="#" class="cta">Let's Get Started</a>
+    </main>
+    <!-- wrapper start -->
+    <div class="wrapper">
+        <span class="icon-close"><ion-icon name="close"></ion-icon></span>
+
+    <div class="form-box login">
+        <h2>Login</h2>
+        <form action="#">
+            <div class="input-box">
+                <span class="icon"><ion-icon name="mail"></ion-icon></span>
+                <input type="email" required>
+                <label>Email</label>
+            </div>
+            <div class="input-box">
+                <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+                <input type="password" required>
+                <label>Password</label>
+            </div>
+            <div class="remember-forgot">
+                <label><input type="checkbox">Remember me</label>
+                <a href="#">Forget Password</a>
+            </div>
+            <button type="submit" class="btn">Login</button>
+            <div class="login-register">
+                <p>Don't have a account?<a href="#" class="register-link"> Register</a></p>
+            </div>
+        </form>
+        </div>
+
+        <div class="form-box register">
+        <h2>Registration</h2>
+        <form action="#">
+            <div class="input-box">
+                <span class="icon"><ion-icon name="person"></ion-icon></span>
+                <input type="text" required>
+                <label>Username</label>
+            </div>
+            <div class="input-box">
+                <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+                <input type="password" required>
+                <label>Password</label>
+            </div>
+            <div class="remember-forgot">
+                <label><input type="checkbox">I agree to the terms & conditions</label>
+            </div>
+            <button type="submit" class="btn">Register</button>
+            <div class="login-register">
+                <p>Already have a account?<a href="#" class="login-link"> Login</a></p>
+            </div>
+        </form>
+        </div>
+    </div>
+    <!-- wrapper end -->
+ </section>
+ <!-- hero section end -->
+
+ <!-- about section start -->
+ <section class="about" id="about">
+    <div class="about-container">
+        <div class="about-text">
+            <h2>About Me</h2>
+            <div class="line"></div>
+            <h3>Hi, I'm Nona Tiara, a web developer passionate about building modern, responsive, and clean websites.</h3>
+            <p>I believe that every small idea has the potential to grow into a successful business when executed consistently and thoughtfully.</p>
+            <a href="#" class="btn-read">Read More</a>
+        </div>
+        <div class="about-img">
+            <img src="nona.jpeg" alt="About Me">
+        </div>
+    </div>
+</section>
+<!-- about section end -->
+
+<!-- services section start -->
+ <section class="services" id="services">
+    <h2 class="title">My Services</h2>
+    <div class="line"></div>
+    
+    <div class="services-list">
+        <div class="service-box">
+            <ion-icon name="desktop-outline"></ion-icon>
+            <h3>Web Development</h3>
+            <p>Creating modern and responsive websites for businesses and personal projects.</p>
+            <a href="#" class="btn-read">Read More</a>
+        </div>
+
+        <div class="service-box">
+            <ion-icon name="color-palette-outline"></ion-icon>
+            <h3>UI/UX Design</h3>
+            <p>Designing user-friendly and visually appealing interfaces for better experience.</p>
+            <a href="#" class="btn-read">Read More</a>
+        </div>
+
+        <div class="service-box">
+            <ion-icon name="flash-outline"></ion-icon>
+            <h3>Website Optimization</h3>
+            <p>Improving website speed, performance, and SEO for better visibility.</p>
+            <a href="#" class="btn-read">Read More</a>
+        </div>
+    </div>
+</section>
+<!-- services section end -->
+
+<!-- contact section start -->
+ <section class="contact" id="contact">
+    <div class="contact-container">
+        <div class="contact-content">
+            <div class="contact-form">
+                <h2>Contact Me</h2>
+                <div class="line"></div>
+                <p>Get in touch. Interested in working together? Feel free to reach out through the form or via email below.</p>
+                
+                <form action="#">
+                    <div class="input-group">
+                        <input type="text" placeholder="Name" required>
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <textarea placeholder="Message" rows="5" required></textarea>
+                    <button type="submit" class="btn-read">Send Message</button>
+                </form>
+            </div>
+
+            <div class="contact-info">
+                <h3>Contact Info</h3>
+                <div class="info-item">
+                    <ion-icon name="mail-outline"></ion-icon>
+                    <p>aratiaraagustindara@gmail.com</p>
+                </div>
+                <div class="info-item">
+                    <ion-icon name="call-outline"></ion-icon>
+                    <p>+62 8571 9349 700</p>
+                </div>
+                <div class="info-item">
+                    <ion-icon name="location-outline"></ion-icon>
+                    <p>Tasikmalaya, Indonesia</p>
+                </div>
+                
+                <div class="social-icons">
+                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                    <a href="#"><ion-icon name="home-outline"></ion-icon></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- contact section end -->
+
+
+<!-- icon link -->
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
